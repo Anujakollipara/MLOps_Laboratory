@@ -1,0 +1,14 @@
+{
+    "dataset": "data/raw/dataset.csv",
+    "target": "Order_Status",
+    "task": "classification",
+    "algorithm": "RandomForest",
+    "training_records": 8000,
+    "testing_records": 2000,
+    "metrics": {
+        "accuracy": 0.7245,
+        "precision_macro": 0.503625712230251,
+        "recall_macro": 0.5240515998114731,
+        "f1_macro": 0.4977878826055938
+    }
+}

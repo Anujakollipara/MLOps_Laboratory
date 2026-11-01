@@ -1,0 +1,22 @@
+
+dataset:
+  path: data/raw/dataset.csv
+  target: Order_Status
+  task: classification
+
+model:
+  algorithm: RandomForest
+  test_size: 0.2
+  random_state: 42
+
+preprocessing:
+  handle_missing: true
+  encode_categorical: true
+  scale_numeric: true
+
+feature_engineering:
+  enabled: true
+
+mlflow:
+  experiment_name: MLOps_Laboratory
+  tracking_uri: http://127.0.0.1:5000
