@@ -6,3 +6,5 @@ PyYAML
 fastapi
 uvicorn
 httpx
+prometheus-client
+evidently==0.7.21

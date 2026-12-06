@@ -1,7 +1,6 @@
-
 dataset:
   path: data/raw/dataset.csv
-  target: Order_Status
+  target: Churn
   task: classification
 
 model:
@@ -11,6 +10,7 @@ model:
 
 preprocessing:
   handle_missing: true
+  handle_invalid: true
   encode_categorical: true
   scale_numeric: true
 
@@ -18,5 +18,5 @@ feature_engineering:
   enabled: true
 
 mlflow:
-  experiment_name: MLOps_Laboratory
+  experiment_name: Telecom_Customer_Churn
   tracking_uri: http://127.0.0.1:5000
