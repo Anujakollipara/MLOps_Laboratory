@@ -22,8 +22,8 @@ jobs:
 
       - name: Build Docker Image
         run: |
-          docker build -t ghcr.io/${{ github.repository_owner }}/mlops-laboratory:latest .
+          docker build -t ghcr.io/anujakollipara/mlops-laboratory:latest .
 
       - name: Push Docker Image
         run: |
-          docker push ghcr.io/${{ github.repository_owner }}/mlops-laboratory:latest
+          docker push ghcr.io/anujakollipara/mlops-laboratory:latest
